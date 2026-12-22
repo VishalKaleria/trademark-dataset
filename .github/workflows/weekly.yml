@@ -1,0 +1,53 @@
+name: Weekly dataset
+
+# The journal comes out on Mondays. Every run releases any of the 4 newest
+# issues that has no release yet, so a missed week is picked up by the next run.
+on:
+  schedule:
+    # Tuesday, and Thursday as a second chance. 23:17 UTC is 04:47 in India: the journal site is slow in the day.
+    - cron: "17 23 * * 2,4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-dataset
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: python3 -m unittest
+      - name: Release new issues
+        run: |
+          failed=0
+          issues=$(python3 -m trademark_dataset list --latest 4)
+          released=$(gh release list --limit 1000 --json tagName --jq '.[].tagName')
+          for n in $issues; do
+            if grep -qx "journal-$n" <<<"$released"; then continue; fi
+            if python3 -m trademark_dataset build "$n" --out "out/$n" &&
+               gh release create "journal-$n" "out/$n"/*.gz "out/$n/manifest.json" \
+                 --title "Trade Marks Journal $n" --notes-file "out/$n/NOTES.md"; then
+              cp "out/$n/manifest.json" "manifests/$n.json"
+            else
+              echo "::error::journal $n was not released"
+              failed=1
+            fi
+          done
+          exit $failed
+      # Keeps a history in git; GitHub also stops schedules in repos with no activity for 60 days.
+      - name: Save manifests
+        if: always()
+        run: |
+          git add manifests
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: add journal manifests"
+          git push
