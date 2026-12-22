@@ -53,3 +53,19 @@ Needs Python 3.11+ and `pdftotext` (`apt install poppler-utils`).
 python -m trademark_dataset list
 python -m trademark_dataset build 2291 --out out/2291
 ```
+
+## Licence
+
+Free for non-commercial use, with credit. **Business use needs permission first.**
+
+- **Dataset** (the files in Releases): [CC BY-NC 4.0](LICENSE-DATA.txt)
+- **Code**: [PolyForm Noncommercial 1.0.0](LICENSE-CODE.md)
+
+Credit it like this:
+
+> Indian trademark dataset by Vishal Kaleria, https://github.com/VishalKaleria/trademark-dataset
+
+For business use, ask by opening an [issue](../../issues).
+
+The journal itself is published by the Trade Marks Registry, Government of India. This licence covers this
+project's code and its compiled dataset, and claims no rights over the journal.

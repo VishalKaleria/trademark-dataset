@@ -135,7 +135,8 @@ def write_dataset(out, journal_no, journal_date, events, sources, unparsed):
     (out / "NOTES.md").write_text(
         f"Trade Marks Journal No. {journal_no}, published {journal_date}.\n\n"
         f"| Event | Rows |\n|---|---|\n{rows}\n\n"
-        f"Adverts that could not be read: {unparsed}. Field guide: see the README.\n",
+        f"Adverts that could not be read: {unparsed}. Field guide: see the README.\n\n"
+        "Free for non-commercial use with credit (CC BY-NC 4.0). Business use needs permission: see the README.\n",
         encoding="utf-8",
     )
     return manifest
