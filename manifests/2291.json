@@ -1,0 +1,76 @@
+{
+  "journal_no": 2291,
+  "journal_date": "2026-12-14",
+  "source": "https://search.ipindia.gov.in/IPOJournal/Journal/Trademark",
+  "counts": {
+    "advertised": 5888,
+    "registered": 106,
+    "renewed": 2174,
+    "removed": 436,
+    "rg3_due": 7607
+  },
+  "unparsed_adverts": 10,
+  "source_files": [
+    {
+      "name": "Class 1-9",
+      "bytes": 18238929,
+      "sha256": "3cb8d8c97e042bb59bb369bceb1cedb4ae7e1600b7649b79bebaf9c207d65af9"
+    },
+    {
+      "name": "Class 10-18",
+      "bytes": 8027538,
+      "sha256": "35b6f15b6ce5eb99ad68a1c977d37469e5fc294b20657b7b4ae8d309d4e57c65"
+    },
+    {
+      "name": "Class 19-27",
+      "bytes": 12568084,
+      "sha256": "6f5375e5debc8b0a195e443c9a263b40755431b4d55312583fd2553f8082a76c"
+    },
+    {
+      "name": "Class 28-36",
+      "bytes": 26029484,
+      "sha256": "50e23bdbf25e5c3ec4d707c51c6bfcc7747e20e008b476fc63283dc06a540199"
+    },
+    {
+      "name": "Class 37-45",
+      "bytes": 18649378,
+      "sha256": "faacb74b8cee5e0fe9f8e966a905a249650f3dd0d90c73ccf3403e3ef0ef7cd1"
+    },
+    {
+      "name": "Multiclass - IRDI",
+      "bytes": 8631183,
+      "sha256": "9a4f2847175f64cf2594a48c439b7bf024e831e264cc294699dfba131c6704cb"
+    },
+    {
+      "name": "Well Known - Notice",
+      "bytes": 1029661,
+      "sha256": "1e51289c3966bf2cf3a6074625653a964673f91252ed0e3a5fad5b68b68f5ddd"
+    }
+  ],
+  "files": {
+    "journal-2291-advertised.csv.gz": {
+      "bytes": 1006187,
+      "sha256": "5d1f3403a1623e0a91d732abaa89576a52f78ea536d20e42eae6e0d657cda9e8"
+    },
+    "journal-2291-registered.csv.gz": {
+      "bytes": 584,
+      "sha256": "b9c098a25f77f42b622658fd0eb9e12048d6899b60af961c213c79285ecff632"
+    },
+    "journal-2291-removed.csv.gz": {
+      "bytes": 3531,
+      "sha256": "6080d0620df994aeb9366edcfac1351aa066847631649093f145ec3195eaabc3"
+    },
+    "journal-2291-renewed.csv.gz": {
+      "bytes": 11599,
+      "sha256": "98831ed72af084beb4e654c2ee6f34c3f693b201c3199d3144c99aa1b6328afd"
+    },
+    "journal-2291-rg3_due.csv.gz": {
+      "bytes": 20934,
+      "sha256": "e59ea27a792ab4d1976ec46499fdb833f627eab69169974918a61059f23e5c3f"
+    },
+    "journal-2291.ndjson.gz": {
+      "bytes": 1116262,
+      "sha256": "08cd7809d9161d4a0dce077c153edf69721bc8ace52441e97844e474ce9fbcd7"
+    }
+  }
+}
