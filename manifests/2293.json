@@ -1,0 +1,71 @@
+{
+  "journal_no": 2293,
+  "journal_date": "2026-12-28",
+  "source": "https://search.ipindia.gov.in/IPOJournal/Journal/Trademark",
+  "counts": {
+    "advertised": 2661,
+    "registered": 5536,
+    "renewed": 2433,
+    "removed": 0,
+    "rg3_due": 4280
+  },
+  "unparsed_adverts": 0,
+  "source_files": [
+    {
+      "name": "Class 1-9",
+      "bytes": 8699644,
+      "sha256": "ca5b63b4306613247663c0177a7794d1253018136f0ffe37a863a972dd6583c8"
+    },
+    {
+      "name": "Class 10-18",
+      "bytes": 3966924,
+      "sha256": "8dd9601c8dee72632c2c4273a298ea296c1d4ff1da172056e2b18eadb39373d3"
+    },
+    {
+      "name": "Class 19-27",
+      "bytes": 5390624,
+      "sha256": "ee511b71bfea710bdb42406abb96dd3cde581d0b1f0fc944eaf9794df022dd6e"
+    },
+    {
+      "name": "Class 28-36",
+      "bytes": 12275219,
+      "sha256": "89134a39f997b9f5ab3309ee11d41f60bb98e8c1cf058b3948ac22af18b5ffe3"
+    },
+    {
+      "name": "Class 37-45",
+      "bytes": 9060422,
+      "sha256": "58cf3f91fcf4ca07f5e6dc58179396edf87fb2166db302dd991b734b5fa4aa1f"
+    },
+    {
+      "name": "Multiclass - Notice",
+      "bytes": 5217485,
+      "sha256": "d63daaf9f1b2a1225385cb70394f400870dbc36e993243f4d0660257384445ef"
+    }
+  ],
+  "files": {
+    "journal-2293-advertised.csv.gz": {
+      "bytes": 490893,
+      "sha256": "08cbcd9d976b7fbc8906230ed8b2efc994fe3b36917c23862d7754cc44987d15"
+    },
+    "journal-2293-registered.csv.gz": {
+      "bytes": 18811,
+      "sha256": "25d62c0405d05448260dc7163b8300c685afee722d782648655a6516b8636eb9"
+    },
+    "journal-2293-removed.csv.gz": {
+      "bytes": 74,
+      "sha256": "571f6cc5f287a91f755ada056d799b6f477649de8f6ab8ef25eeb5b33a22d4dd"
+    },
+    "journal-2293-renewed.csv.gz": {
+      "bytes": 12599,
+      "sha256": "b87e3f82ce0f61a863993a58c4509253eb5a6721fa2c35928ea9a9295d28bd18"
+    },
+    "journal-2293-rg3_due.csv.gz": {
+      "bytes": 12046,
+      "sha256": "029d82c6ba7654eaa1e47f923e59c915127c3b5b6dd549813c15de98e5108ba6"
+    },
+    "journal-2293.ndjson.gz": {
+      "bytes": 570278,
+      "sha256": "9cd9dcd6597e07827556ba9fa252b35acb98e36e8355e784cf48a41ec9ab3abd"
+    }
+  }
+}
